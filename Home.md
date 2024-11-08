@@ -1,0 +1,2 @@
+Welcome to the Restaurant-website wiki!
+STILL WORKING ON THIS SITE . REACH OUT FOR SUGGESTION AND ISSUES .
